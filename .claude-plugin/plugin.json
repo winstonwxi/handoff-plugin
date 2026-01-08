@@ -1,0 +1,13 @@
+{
+  "name": "handoff",
+  "version": "1.1.0",
+  "description": "Automatically captures conversation context to JSON before compaction, enabling seamless session transfers",
+  "author": {
+    "name": "wweijr"
+  },
+  "repository": "https://github.com/wweijr/handoff-plugin",
+  "license": "MIT",
+  "keywords": ["handoff", "compaction", "context", "session", "transfer"],
+  "hooks": "./hooks/hooks.json",
+  "commands": "./commands/"
+}
